@@ -1,1 +1,9 @@
 @import "tailwindcss";
+#menu-btn {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+#menu-btn.icon-changing {
+  transform: rotate(90deg) scale(0.85);
+  opacity: 0.5;
+}
