@@ -29,7 +29,7 @@
 
 
       
-        <nav class="flex items-center gap-8">
+        <nav class="flex items-center gap-8 max-[1023px]: gap-5">
           <a href="#" class="border-b-2 border-[#57424c7] pb-1 text-sm font-semibold text-[#351080]">Home</a>
           <a href="#" class="text-sm font-medium text-[#21105c] transition-colors duration-300 hover:text-[#6425d5]">Features</a>
           <a href="#" class="text-sm font-medium text-[#21105c] transition-colors duration-300 hover:text-[#6425d5]">FAQ</a>
@@ -49,11 +49,14 @@
   </button>
     </div>
 
-    <section class=" mx-auto flex w-full max-w-[1400px] min-h-[550px] items-center justify-between gap-4 py-16 w-[92%]">
-      <div class="w-[45%] max-w-[520px]">
+    <section class=" mx-auto flex w-[92%] max-w-[1400px] min-h-[550px] items-center justify-between gap-4 py-16 
+    md:max-lg:gap-6">
+      <div class="w-[45%] max-w-[520px]
+      max-[1023px]:w-[48%]">
         <span class="inline-flex items-center rounded-full bg-[#ede2ff] px-4 text-sm font-semibold
         text-[#4b19af]">Learn. Build .Grow</span>
-        <h1 class="mt-4 text-6xl max-w-[450px] font-extrabold leading-[1.12] tracking-tight text-[#21105c]">
+        <h1 class="mt-4 text-6xl max-w-[450px] font-extrabold leading-[1.12] tracking-tight text-[#21105c]
+        max-[1023px]:text-4xl">
         <span class="text-[#21105c]">Learn</span> 
         <span class="text-[#5724c7]">
             Skills. Build Projects. Get Mentored.
@@ -63,36 +66,49 @@
          AfroLearn is your all-in-one plattform to learn web developement, UI/UX, build a standout 
          portfolio and connect with industry experts
         </p>
-        <div class=" mt-7 flex items-center gap-4">
+        <div class=" mt-7 flex items-center gap-3 md:max-lg:gap-2">
               <a class="rounded-full bg-[#5724c7] px-7 py-3 text-sm font-semibold text-white shadow-md transition-all
-              duration-300 hover:bg-[#351080]">
+              duration-300 hover:bg-[#351080]
+              md:max-lg:px-4 md:max-lg:py-3 md:max-lg:text-xs whitespace-nowrap md:max-lg:hover:bg-[#351080]">
           Start Learning &rarr;
         </a>
          <a class="rounded-full border border-[#5724c7] bg-white px-7 py-3 text-sm font-semibold 
-         text-[#351080] transition-all duration-300 hover:bg-[#f1e9ff]">
+         text-[#351080] transition-all duration-300 hover:bg-[#f1e9ff]
+          md:max-lg:px-4 md:max-lg:py-3 md:max-lg:text-xs whitespace-nowrap">
           Connect a Mentor
         </a>
         </div>
       
 
       </div>
-      <div class="relative isolate w-[55%]   ">
-        <!--purple rounded background-->
-        <div class="absolute right-4 top-16 z-0 h-[350px] w-[280px] rotate-6 rounded-[40px] bg-gradient-to-br from-[#dcc5ff] to-[#9254e8] 
-        opacity-80"></div>
-        <!--circle-outline-->
-        <div class="absolute left-1/2 top-8 z-[5] h-[380px] w-[440px] rounded-full border-[3px] 
-        border-[#b58aef]/60">
+      <div class="relative isolate w-[55%] md:max-lg:w-1/2 max-md:w-full max-md:max-w-[420px] max-md:mx-auto">
 
-        </div>
+    <!-- Purple rounded background -->
+    <div class="absolute right-4 top-16 z-0 h-[350px] w-[280px] rotate-6 rounded-[40px] bg-gradient-to-br from-[#dcc5ff] to-[#9254eb] opacity-80
 
-        <!--hero-image-->
-        <img src="./images/her-img.PNG"
-        alt="afrolearn student image"
-        class="w-full h-auto object-contain  relative
-        z-10 h-auto w-full object-contain ">
-      
-      </div>
+    md:max-lg:right-[8%] md:max-lg:top-[12%] md:max-lg:h-auto md:max-lg:w-[72%] md:max-lg:aspect-[4/5] md:max-lg:rotate-3
+
+    max-md:right-[5%] max-md:top-[12%] max-md:h-auto max-md:w-[72%] max-md:aspect-[4/5] max-md:rotate-3">
+    </div>
+
+
+    <!-- Circle outline -->
+    <div class="absolute left-1/2 top-8 z-[5] h-[380px] w-[440px] -translate-x-1/2 rounded-full border-[3px] border-[#b58aef]/60
+
+    md:max-lg:top-[5%] md:max-lg:h-auto md:max-lg:w-[95%] md:max-lg:aspect-square
+
+    max-md:top-[5%] max-md:h-auto max-md:w-[95%] max-md:aspect-square">
+    </div>
+
+
+    <!-- Hero image -->
+    <img
+        src="./images/her-img.PNG"
+        alt="AfroLearn student"
+        class="relative z-10 block h-auto w-full object-contain"
+    >
+
+</div>
     </section>
     <!-- Features Bar -->
 <section class="relative z-20 mx-auto  -mt-2 flex w-[92%] items-center justify-between rounded-[24px] border border-[#F0E9FA] bg-white px-6 py-5 shadow-[0_8px_30px_rgba(65,25,130,0.10)]">
