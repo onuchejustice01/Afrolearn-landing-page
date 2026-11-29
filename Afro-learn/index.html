@@ -16,38 +16,67 @@
   </head>
   <body>
     <header class="main-header w-full bg-[#fef] font-['Poppins'] text-[#21105c] overflow-hidden mb-16">
-    <div class="header w-[92%] mx-auto">
-      <div class="flex items-center justify-between pt-4">
-      <div class="header-left">
-        <a href="index.html" class="logo">
-          <img src="./images/afrolearn-logo-img.PNG" class="logo-img w-36 h-auto">
-        </a>
-
-        </a>
-          
-      </div>
-
-
-      
-        <nav class="flex items-center gap-8 max-[1023px]: gap-5">
-          <a href="#" class="border-b-2 border-[#57424c7] pb-1 text-sm font-semibold text-[#351080]">Home</a>
-          <a href="#" class="text-sm font-medium text-[#21105c] transition-colors duration-300 hover:text-[#6425d5]">Features</a>
-          <a href="#" class="text-sm font-medium text-[#21105c] transition-colors duration-300 hover:text-[#6425d5]">FAQ</a>
-          <a href="#" class="text-sm font-medium text-[#21105c] transition-colors duration-300 hover:text-[#6425d5]">Pricing</a>
-        </nav>
-
     
-          <a class="rounded-full bg-[#351080] px-6 py-3 text-sm font-semibold text-white shadow-md transition-all duration-300
-          hover:bg-[#5724c7]">Get Started</a>
-      
 
-      </div>
-         <button class="">
-    <span></span>
-    <span></span>
-    <span></span>
-  </button>
+<div class="header w-[92%] mx-auto">
+
+  <div class="flex items-center justify-between pt-4">
+
+    <!-- Logo -->
+    <div class="header-left">
+      <a href="index.html" class="logo">
+        <img src="./images/afrolearn-logo-img.PNG" class="logo-img w-36 h-auto">
+      </a>
     </div>
+
+    <!-- Desktop and Tablet Navigation -->
+    <nav class="flex items-center gap-8 max-[1023px]:gap-5 max-[767px]:hidden">
+      <a href="#" class="border-b-2 border-[#57424c7] pb-1 text-sm font-semibold text-[#351080]">Home</a>
+
+      <a href="#" class="text-sm font-medium text-[#21105c] transition-colors duration-300 hover:text-[#6425d5]">Features</a>
+
+      <a href="#" class="text-sm font-medium text-[#21105c] transition-colors duration-300 hover:text-[#6425d5]">FAQ</a>
+
+      <a href="#" class="text-sm font-medium text-[#21105c] transition-colors duration-300 hover:text-[#6425d5]">Pricing</a>
+    </nav>
+
+    <!-- Get Started Button -->
+    <a href="#" class="rounded-full bg-[#351080] px-6 py-3 text-sm font-semibold text-white shadow-md transition-all duration-300 hover:bg-[#5724c7] max-[767px]:hidden">
+      Get Started
+    </a>
+
+    <!-- Mobile Hamburger Button -->
+    <button id="menu-btn" class="hidden max-[767px]:flex flex-col gap-1.5 p-2">
+      <span class="w-6 h-0.5 bg-[#351080] rounded-full"></span>
+      <span class="w-6 h-0.5 bg-[#351080] rounded-full"></span>
+      <span class="w-6 h-0.5 bg-[#351080] rounded-full"></span>
+    </button>
+
+  </div>
+
+  <!-- Mobile Dropdown Menu -->
+  <div id="mobile-menu" class="hidden max-[767px]:w-[75%] mx-auto mt-4 rounded-xl bg-[#351080]/90 backdrop-blur-md shadow-lg p-5">
+
+    <nav class="flex flex-col items-center gap-5">
+
+      <a href="#" class="text-white font-medium">Home</a>
+
+      <a href="#" class="text-white font-medium">Features</a>
+
+      <a href="#" class="text-white font-medium">FAQ</a>
+
+      <a href="#" class="text-white font-medium">Pricing</a>
+
+      <a href="#" class="w-full rounded-full bg-white py-3 text-center text-sm font-semibold text-[#351080]">
+        Get Started
+      </a>
+
+    </nav>
+
+  </div>
+
+</div>
+
 
     <section class=" mx-auto flex w-[92%] max-w-[1400px] min-h-[550px] items-center justify-between gap-4 py-16 
     md:max-lg:gap-6">
