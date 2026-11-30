@@ -20,17 +20,17 @@
 
 
 
-<div class="header relative z-50 w-[92%] mx-auto">
+<div class="header relative z-50 mx-auto w-[92%] max-[767px]:fixed max-[767px]:left-0 max-[767px]:top-0 max-[767px]:z-[100] max-[767px]:w-full max-[767px]:bg-[#fef]/85 max-[767px]:px-[4%] max-[767px]:backdrop-blur-md max-[767px]:shadow-md">
 
   <!-- Navbar Row -->
-  <div class="flex items-center justify-between pt-4">
+  <div class="flex items-center justify-between pt-4 pb-2">
 
     <!-- Logo -->
     <div class="header-left">
       <a href="index.html" class="logo">
         <img
           src="./images/afrolearn-logo-img.PNG"
-          class="logo-img w-36 h-auto"
+          class="logo-img h-auto w-36"
           alt="AfroLearn Logo"
         >
       </a>
@@ -72,18 +72,17 @@
       aria-label="Open navigation menu"
       aria-expanded="false"
       aria-controls="mobile-menu"
-      class="hidden max-[767px]:flex items-center justify-center p-2 text-[36px] font-normal leading-none text-[#351080]"
+      class="hidden items-center justify-center p-2 text-[36px] font-normal leading-none text-[#351080] max-[767px]:flex"
     >
       ☰
     </button>
 
   </div>
 
-
   <!-- Mobile Dropdown Menu -->
   <div
     id="mobile-menu"
-    class="absolute right-0 top-full z-50 mt-4 hidden w-[75%] rounded-xl bg-[#351080]/75 p-5 shadow-lg backdrop-blur-sm min-[768px]:hidden"
+    class="absolute right-[4%] top-full z-50 mt-4 hidden w-[75%] rounded-xl bg-[#351080]/75 p-5 shadow-lg backdrop-blur-sm min-[768px]:hidden"
   >
 
     <nav class="flex flex-col items-center gap-5">
@@ -121,6 +120,9 @@
 
 
 
+
+
+
 <section class="mx-auto flex w-[92%] max-w-[1400px] min-h-[550px] items-center justify-between gap-4 py-16
     md:max-lg:gap-6
     max-md:flex-col-reverse max-md:gap-8 max-md:py-8">
@@ -134,7 +136,7 @@
             Learn. Build. Grow
         </span>
 
-        <h1 class="mt-4 max-w-[450px] text-6xl font-extrabold leading-[1.12] tracking-tight text-[#21105c]
+        <h1 class="mt-[8px] max-w-[450px] text-6xl font-extrabold leading-[1.12] tracking-tight text-[#21105c]
             max-[1023px]:text-4xl max-md:max-w-[400px] max-md:text-4xl">
 
             <span class="text-[#21105c]">Learn</span>
@@ -178,35 +180,32 @@
 
 
     <!-- Hero Image Container -->
-    <div class="relative isolate mb-[48px] w-[55%] md:max-lg:w-1/2
-        max-md:mb-0 max-md:w-full max-md:max-w-[420px] max-md:mx-auto">
+    
+<div class="relative isolate mb-[48px] w-[55%] md:max-lg:w-1/2
+    max-md:mb-[36px] max-md:mt-[120px] max-md:w-full max-md:max-w-[420px] max-md:mx-auto">
 
-        <!-- Purple Rounded Background -->
-     <div class="absolute left-1/2 top-8 z-[5] h-[320px] w-[370px] -translate-x-1/2 rounded-full border-[3px] border-[#b58aef]/60
+    <!-- Purple Rounded Background -->
+    <div class="absolute left-1/2 top-8 z-[5] h-[300px] w-[300px] -translate-x-1/2 rounded-full border-[3px] border-[#b58aef]/60
+        md:max-lg:top-[8%] md:max-lg:h-auto md:max-lg:w-[65%] md:max-lg:aspect-square
+        max-md:top-[5%] max-md:h-auto max-md:w-[75%] max-md:aspect-square">
+    </div>
 
-    md:max-lg:top-[8%] md:max-lg:h-auto md:max-lg:w-[60%] md:max-lg:aspect-square
+    <!-- Circle Outline -->
+    <div class="absolute left-1/2 top-8 z-[5] h-[300px] w-[300px] -translate-x-1/2 rounded-full border-[3px] border-[#b58aef]/60
+        md:max-lg:top-[5%] md:max-lg:h-auto md:max-lg:w-[75%] md:max-lg:aspect-square
+        max-md:top-[5%] max-md:h-auto max-md:w-[75%] max-md:aspect-square">
+    </div>
 
-    max-md:top-[5%] max-md:h-auto max-md:w-[75%] max-md:aspect-square">
+    <!-- Hero Image -->
+    <img
+        src="./images/her-img.PNG"
+        alt="AfroLearn student"
+        class="relative z-10 block h-auto w-full object-contain"
+        data-aos="zoom-in"
+    >
+
 </div>
 
-
-        <!-- Circle Outline -->
-        <div class="absolute left-1/2 top-8 z-[5] h-[320px] w-[370px] -translate-x-1/2 rounded-full border-[3px] border-[#b58aef]/60
-
-            md:max-lg:top-[5%] md:max-lg:h-auto md:max-lg:w-[80%] md:max-lg:aspect-square
-
-            max-md:top-[5%] max-md:h-auto max-md:w-[75%] max-md:aspect-square">
-        </div>
-
-
-        <!-- Hero Image -->
-        <img
-            src="./images/her-img.PNG"
-            alt="AfroLearn student"
-            class="relative z-10 block h-auto w-full object-contain"
-       data-aos="zoom-in" >
-
-    </div>
 
 </section>
 
@@ -313,27 +312,26 @@
 
  </header>
 
- <main class="mb-[64px]">
+ <main class="mb-[128px]">
 
 <!-- ABOUT SECTION -->
 
-<section class="mx-auto flex min-h-[290px] w-[92%] max-w-[1100px] items-center justify-between gap-8 overflow-hidden rounded-[22px] border border-[#e8ddff] bg-gradient-to-br from-[#faf7ff] via-[#f5efff] to-[#eee5ff] px-6 py-6 shadow-sm
+
+<section class="mx-auto mt-16 flex min-h-[290px] w-[92%] max-w-[1100px] items-center justify-between gap-8 overflow-hidden rounded-[22px] 
+border border-[#e8ddff] bg-gradient-to-br from-[#faf7ff] via-[#f5efff] to-[#eee5ff] px-6 py-6 shadow-sm
 
     md:max-lg:min-h-[320px] md:max-lg:gap-4 md:max-lg:px-5 md:max-lg:py-7
 
-    max-md:mt-8 max-md:min-h-0 max-md:flex-col-reverse max-md:items-center
+    max-md:min-h-0 max-md:flex-col-reverse max-md:items-center
     max-md:gap-5 max-md:rounded-[20px] max-md:px-5 max-md:py-6">
 
     <!-- LEFT CONTENT -->
     <div class="flex w-[49%] flex-col
-
         md:max-lg:w-[49%]
-
         max-md:w-full">
 
         <!-- ABOUT BADGE -->
         <span class="mb-3 flex w-fit items-center gap-2 rounded-full bg-[#e9ddff] px-3 py-1 text-[12px] font-bold text-[#4917a6]
-
             max-md:mb-3 max-md:text-[11px]">
 
             <span class="h-2 w-2 rounded-full bg-[#692bd1]"></span>
@@ -345,9 +343,7 @@
 
         <!-- HEADING -->
         <h2 class="mb-3 text-[32px] font-extrabold leading-[1.15] tracking-tight text-[#171047]
-
             md:max-lg:text-[27px]
-
             max-md:mb-3 max-md:text-[27px] max-md:leading-[1.2]">
 
             What is <span class="text-[#6425c5]">AfroLearn?</span>
@@ -357,9 +353,7 @@
 
         <!-- DESCRIPTION -->
         <p class="mb-5 max-w-[510px] text-[14px] leading-[1.45] text-[#302653]
-
             md:max-lg:mb-4 md:max-lg:text-[13px] md:max-lg:leading-[1.5]
-
             max-md:mb-5 max-md:text-[13px] max-md:leading-[1.65]">
 
             AfroLearn is a modern e-learning platform designed to empower Africans with in-demand digital skills. We bridge the gap between talent and opportunity by providing world-class courses, expert mentorship and career resources.
@@ -369,14 +363,11 @@
 
         <!-- BENEFITS GRID -->
         <div class="mb-6 grid grid-cols-2 gap-x-5 gap-y-3
-
             md:max-lg:mb-5 md:max-lg:gap-x-3 md:max-lg:gap-y-4
-
             max-md:mb-6 max-md:grid-cols-1 max-md:gap-x-0 max-md:gap-y-3">
 
             <!-- BENEFIT 1 -->
             <div class="flex items-center gap-2">
-
                 <span class="flex h-[19px] w-[19px] shrink-0 items-center justify-center rounded-full bg-[#6b2bd1] text-[12px] font-bold text-white">
                     ✓
                 </span>
@@ -384,13 +375,11 @@
                 <span class="text-[13px] font-semibold text-[#26194e] max-md:text-[12px]">
                     Learn in-demand skills
                 </span>
-
             </div>
 
 
             <!-- BENEFIT 2 -->
             <div class="flex items-center gap-2">
-
                 <span class="flex h-[19px] w-[19px] shrink-0 items-center justify-center rounded-full bg-[#6b2bd1] text-[12px] font-bold text-white">
                     ✓
                 </span>
@@ -398,13 +387,11 @@
                 <span class="text-[13px] font-semibold text-[#26194e] max-md:text-[12px]">
                     Build a professional portfolio
                 </span>
-
             </div>
 
 
             <!-- BENEFIT 3 -->
             <div class="flex items-center gap-2">
-
                 <span class="flex h-[19px] w-[19px] shrink-0 items-center justify-center rounded-full bg-[#6b2bd1] text-[12px] font-bold text-white">
                     ✓
                 </span>
@@ -412,13 +399,11 @@
                 <span class="text-[13px] font-semibold text-[#26194e] max-md:text-[12px]">
                     Get mentored by experts
                 </span>
-
             </div>
 
 
             <!-- BENEFIT 4 -->
             <div class="flex items-center gap-2">
-
                 <span class="flex h-[19px] w-[19px] shrink-0 items-center justify-center rounded-full bg-[#6b2bd1] text-[12px] font-bold text-white">
                     ✓
                 </span>
@@ -426,7 +411,6 @@
                 <span class="text-[13px] font-semibold text-[#26194e] max-md:text-[12px]">
                     Unlock better career opportunities
                 </span>
-
             </div>
 
         </div>
@@ -435,7 +419,6 @@
         <!-- CTA BUTTON -->
         <a href="#"
             class="inline-flex w-fit items-center gap-2 rounded-full bg-gradient-to-r from-[#702bd8] to-[#5014b5] px-6 py-2.5 text-[13px] font-bold text-white shadow-md shadow-purple-300/50 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-purple-400/40
-
             max-md:px-5 max-md:py-3 max-md:text-[12px]">
 
             Learn More About Us
@@ -449,18 +432,14 @@
 
     <!-- RIGHT IMAGE CONTAINER -->
     <div class="relative flex w-[49%] items-center justify-center
-
         md:max-lg:w-[47%]
-
         max-md:mb-2 max-md:w-full max-md:px-2">
 
         <img
             src="./images/about-img.PNG"
             alt="AfroLearn learning platform illustration"
             class="h-auto w-full max-w-[550px] object-contain
-
             md:max-lg:max-w-[340px]
-
             max-md:max-w-[320px]">
 
     </div>
@@ -468,11 +447,12 @@
 </section>
 
 
+
   <!-- Courses Section -->
 
 
 
-<section class="mx-auto flex w-[92%] max-w-[1100px] flex-col items-center gap-8 py-16 lg:flex-row lg:items-center lg:gap-7 md:max-lg:items-start md:max-lg:gap-7
+<section class="mt-[64px] mx-auto flex w-[92%] max-w-[1100px] flex-col items-center gap-8 py-16 lg:flex-row lg:items-center lg:gap-7 md:max-lg:items-start md:max-lg:gap-7
 
     max-md:gap-7 max-md:py-10">
 
@@ -624,7 +604,7 @@
 
 
 
-<section class="mx-auto flex w-[92%] max-w-[1100px] flex-col items-center gap-10 py-16 md:flex-row md:gap-8 md:max-lg:items-center md:max-lg:gap-5 max-md:gap-7 max-md:py-10">
+<section class="mx-auto mt-16 flex w-[92%] max-w-[1100px] flex-col items-center gap-10 py-16 md:flex-row md:gap-8 md:max-lg:items-center md:max-lg:gap-5 max-md:gap-7 max-md:py-10">
 
   <!-- LEFT - SECTION INTRODUCTION -->
   <div class="w-full md:w-[36%] md:max-lg:w-[30%]">
@@ -654,11 +634,7 @@
   <!-- MENTOR PROFILES -->
   <div id="mentors" class="flex w-full items-center justify-between gap-2 md:w-[64%] md:max-lg:w-[70%] md:max-lg:gap-1 max-md:gap-1">
 
-    <!-- PREVIOUS BUTTON -->
-    <button class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[#CBB8E8] text-xl text-[#351080] transition hover:bg-[#EDE2FF] md:max-lg:h-7 md:max-lg:w-7 max-md:h-6 max-md:w-6 max-md:text-base">
-      ‹
-    </button>
-
+  
 
     <!-- MENTOR 1 -->
     <div class="flex min-w-0 flex-1 flex-col items-center text-center">
@@ -740,11 +716,6 @@
     </div>
 
 
-    <!-- NEXT BUTTON -->
-    <button class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[#CBB8E8] text-xl text-[#351080] transition hover:bg-[#EDE2FF] md:max-lg:h-7 md:max-lg:w-7 max-md:h-6 max-md:w-6 max-md:text-base">
-      ›
-    </button>
-
   </div>
 
 </section>
@@ -752,7 +723,8 @@
 
 
 
-<section class="mx-auto w-[92%] max-w-[1100px] py-16">
+
+<section class="mx-auto w-[92%] max-w-[1100px] py-16 mt-[54px]">
 
   <!-- MAIN FOUNDER CARD -->
   <div class="relative flex flex-col overflow-hidden rounded-[28px] border border-[#E9DDF8] bg-gradient-to-br from-white via-[#F8F3FF] to-[#EDE2FF] shadow-[0_12px_35px_rgba(65,25,130,0.08)] md:min-h-[320px] md:flex-row md:max-lg:min-h-[380px]">
@@ -856,7 +828,7 @@
 
 
 
-<section class="w-[92%] max-w-[1100px] pb-16 mx-auto w-full min-h-[290px] relative w-full overflow-hidden bg-gradient-to-br from-[#faf8ff] via-[#f5f0ff] to-[#eee7ff] px-10 py-10 md:max-lg:px-6 md:max-lg:py-8 max-md:px-4 max-md:py-7 max-md:pb-10">
+<section class="mx-auto mt-16 w-[92%] max-w-[1100px] w-full min-h-[290px] relative overflow-hidden bg-gradient-to-br from-[#faf8ff] via-[#f5f0ff] to-[#eee7ff] px-10 py-10 pb-16 md:max-lg:px-6 md:max-lg:py-8 max-md:px-4 max-md:py-7 max-md:pb-10">
 
     <div class="relative z-10 mx-auto max-w-[1100px]">
 
@@ -879,9 +851,7 @@
 
         <div class="flex items-center gap-4 md:max-lg:gap-2 max-md:gap-2">
 
-            <button class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[#b99be9] bg-white/80 text-xl text-[#5420a5] shadow-sm transition hover:bg-[#692bd1] hover:text-white md:max-lg:h-7 md:max-lg:w-7 max-md:h-7 max-md:w-7 max-md:text-base">
-                ‹
-            </button>
+           
 
             <div class="grid flex-1 grid-cols-3 gap-5 md:max-lg:gap-3 max-md:grid-cols-1 max-md:gap-3">
 
@@ -961,9 +931,7 @@
 
             </div>
 
-            <button class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[#b99be9] bg-white/80 text-xl text-[#5420a5] shadow-sm transition hover:bg-[#692bd1] hover:text-white md:max-lg:h-7 md:max-lg:w-7 max-md:h-7 max-md:w-7 max-md:text-base">
-                ›
-            </button>
+           
 
         </div>
 
@@ -976,10 +944,12 @@
 
 
 
+
  </main>
 
 
-<footer class="relative w-full overflow-hidden bg-gradient-to-r from-[#351078] via-[#40128f] to-[#5215b9] text-white">
+
+<footer class="relative mt-16 w-full overflow-hidden bg-gradient-to-r from-[#351078] via-[#40128f] to-[#5215b9] text-white">
 
     <div class="absolute inset-0 pointer-events-none opacity-30">
         <div class="absolute -top-24 left-[-5%] h-48 w-[110%] rounded-[50%] bg-[#8e51ed]"></div>
@@ -1089,6 +1059,7 @@
     </div>
 
 </footer>
+
 
   </body>
     
