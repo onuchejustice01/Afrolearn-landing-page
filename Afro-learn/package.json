@@ -12,5 +12,8 @@
     "@tailwindcss/vite": "^4.3.5",
     "tailwindcss": "^4.3.5",
     "vite": "^8.4.0"
+  },
+  "dependencies": {
+    "aos": "^2.3.4"
   }
 }

@@ -1,6 +1,7 @@
 
 import './style.css'
-
+import AOS from 'aos'
+import 'aos/dist/aos.css'
 
 
 const menuBtn = document.getElementById("menu-btn");
@@ -68,4 +69,11 @@ mobileLinks.forEach(function (link) {
 
     });
 
+});
+
+// <!--for animation of the afro learning page -->
+AOS.init({
+    duration: 1000,
+    once: false,
+    offset: 100,
 });
