@@ -73,7 +73,8 @@ mobileLinks.forEach(function (link) {
 
 // <!--for animation of the afro learning page -->
 AOS.init({
-    duration: 1000,
+    duration: 1600,
     once: false,
     offset: 100,
+
 });

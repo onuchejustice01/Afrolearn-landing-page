@@ -15,12 +15,14 @@
 
   </head>
   <body>
-    <header class="main-header w-full bg-[#fef] font-['Poppins'] text-[#21105c] overflow-hidden mb-16">
+    <header class="main-header w-full bg-[#fef] font-['Poppins'] text-[#21105c] overflow-hidden mb-[84px]"
+    id="home">
     
 
 
 
-<div class="header relative z-50 mx-auto w-[92%] max-[767px]:fixed max-[767px]:left-0 max-[767px]:top-0 max-[767px]:z-[100] max-[767px]:w-full max-[767px]:bg-[#fef]/85 max-[767px]:px-[4%] max-[767px]:backdrop-blur-md max-[767px]:shadow-md">
+<div class="header relative z-50 mx-auto w-[92%] max-[767px]:fixed max-[767px]:left-0 max-[767px]:top-0 max-[767px]:z-[100] max-[767px]:w-full
+ max-[767px]:bg-[#fef]/85 max-[767px]:px-[4%] max-[767px]:backdrop-blur-md max-[767px]:shadow-md">
 
   <!-- Navbar Row -->
   <div class="flex items-center justify-between pt-4 pb-2">
@@ -39,20 +41,20 @@
     <!-- Desktop and Tablet Navigation -->
     <nav class="flex items-center gap-8 max-[1023px]:gap-5 max-[767px]:hidden">
 
-      <a href="#" class="border-b-2 border-[#57424c] pb-1 text-sm font-semibold text-[#351080]">
+      <a href="#home" class="border-b-2 border-[#57424c] pb-1 text-sm font-semibold text-[#351080]">
         Home
       </a>
 
-      <a href="#" class="text-sm font-medium text-[#21105c] transition-colors duration-300 hover:text-[#6425d5]">
-        Features
+      <a href="#about" class="text-sm font-medium text-[#21105c] transition-colors duration-300 hover:text-[#6425d5]">
+        About
       </a>
 
-      <a href="#" class="text-sm font-medium text-[#21105c] transition-colors duration-300 hover:text-[#6425d5]">
-        FAQ
+      <a href="#courses" class="text-sm font-medium text-[#21105c] transition-colors duration-300 hover:text-[#6425d5]">
+        Courses
       </a>
 
-      <a href="#" class="text-sm font-medium text-[#21105c] transition-colors duration-300 hover:text-[#6425d5]">
-        Pricing
+      <a href="#mentors" class="text-sm font-medium text-[#21105c] transition-colors duration-300 hover:text-[#6425d5]">
+        Mentors
       </a>
 
     </nav>
@@ -323,7 +325,7 @@ border border-[#e8ddff] bg-gradient-to-br from-[#faf7ff] via-[#f5efff] to-[#eee5
     md:max-lg:min-h-[320px] md:max-lg:gap-4 md:max-lg:px-5 md:max-lg:py-7
 
     max-md:min-h-0 max-md:flex-col-reverse max-md:items-center
-    max-md:gap-5 max-md:rounded-[20px] max-md:px-5 max-md:py-6">
+    max-md:gap-5 max-md:rounded-[20px] max-md:px-5 max-md:py-6" data-aos="fade-up" id="about">
 
     <!-- LEFT CONTENT -->
     <div class="flex w-[49%] flex-col
@@ -440,7 +442,7 @@ border border-[#e8ddff] bg-gradient-to-br from-[#faf7ff] via-[#f5efff] to-[#eee5
             alt="AfroLearn learning platform illustration"
             class="h-auto w-full max-w-[550px] object-contain
             md:max-lg:max-w-[340px]
-            max-md:max-w-[320px]">
+            max-md:max-w-[320px]" data-aos="zoom-in">
 
     </div>
 
@@ -452,9 +454,10 @@ border border-[#e8ddff] bg-gradient-to-br from-[#faf7ff] via-[#f5efff] to-[#eee5
 
 
 
-<section class="mt-[64px] mx-auto flex w-[92%] max-w-[1100px] flex-col items-center gap-8 py-16 lg:flex-row lg:items-center lg:gap-7 md:max-lg:items-start md:max-lg:gap-7
+<section class="mt-[64px] mx-auto flex w-[92%] max-w-[1100px] flex-col items-center gap-8 py-16 lg:flex-row lg:items-center 
+lg:gap-7 md:max-lg:items-start md:max-lg:gap-7
 
-    max-md:gap-7 max-md:py-10">
+    max-md:gap-7 max-md:py-10" data-aos="fade-up" id-courses>
 
     <!-- Left Content -->
     <div class="w-full lg:w-[32%] md:max-lg:w-full">
@@ -604,7 +607,9 @@ border border-[#e8ddff] bg-gradient-to-br from-[#faf7ff] via-[#f5efff] to-[#eee5
 
 
 
-<section class="mx-auto mt-16 flex w-[92%] max-w-[1100px] flex-col items-center gap-10 py-16 md:flex-row md:gap-8 md:max-lg:items-center md:max-lg:gap-5 max-md:gap-7 max-md:py-10">
+<section class="mx-auto my-[64px] flex w-[92%] max-w-[1100px] flex-col items-center gap-10 py-16 
+md:flex-row md:gap-8 md:max-lg:items-center md:max-lg:gap-5 max-md:gap-7 max-md:py-10" data-aos="zoom-in" 
+id="mentors">
 
   <!-- LEFT - SECTION INTRODUCTION -->
   <div class="w-full md:w-[36%] md:max-lg:w-[30%]">
@@ -632,7 +637,7 @@ border border-[#e8ddff] bg-gradient-to-br from-[#faf7ff] via-[#f5efff] to-[#eee5
 
 
   <!-- MENTOR PROFILES -->
-  <div id="mentors" class="flex w-full items-center justify-between gap-2 md:w-[64%] md:max-lg:w-[70%] md:max-lg:gap-1 max-md:gap-1">
+  <div id="mentors" class="flex w-full items-center justify-between gap-2 md:w-[64%] md:max-lg:w-[70%] md:max-lg:gap-1 max-md:gap-1" data-aos="fade-left">
 
   
 
@@ -724,7 +729,7 @@ border border-[#e8ddff] bg-gradient-to-br from-[#faf7ff] via-[#f5efff] to-[#eee5
 
 
 
-<section class="mx-auto w-[92%] max-w-[1100px] py-16 mt-[54px]">
+<section class="mx-auto w-[92%] max-w-[1100px] py-16 mt-[54px]" data-aos="fade-up">
 
   <!-- MAIN FOUNDER CARD -->
   <div class="relative flex flex-col overflow-hidden rounded-[28px] border border-[#E9DDF8] bg-gradient-to-br from-white via-[#F8F3FF] to-[#EDE2FF] shadow-[0_12px_35px_rgba(65,25,130,0.08)] md:min-h-[320px] md:flex-row md:max-lg:min-h-[380px]">
@@ -744,7 +749,7 @@ border border-[#e8ddff] bg-gradient-to-br from-[#faf7ff] via-[#f5efff] to-[#eee5
         src="./images/founder3-img.PNG"
         alt="AfroLearn Founder"
         class="relative z-10 h-[300px] w-full object-contain object-bottom md:h-[320px] md:max-lg:h-[380px] lg:h-[460px]"
-
+        data-aos="zoom-in"
       >
 
       <!-- Decorative dots -->
@@ -794,7 +799,7 @@ border border-[#e8ddff] bg-gradient-to-br from-[#faf7ff] via-[#f5efff] to-[#eee5
 
 
     <!-- RIGHT FOUNDER QUOTE -->
-    <div class="relative z-10 flex w-full items-center px-7 pb-10 md:w-[28%] md:px-5 md:py-8 md:max-lg:px-3">
+    <div class="relative z-10 flex w-full items-center px-7 pb-10 md:w-[28%] md:px-5 md:py-8 md:max-lg:px-3" data-aos="fade-left">
 
       <div class="relative w-full rounded-[22px] border border-[#E5D5FA] bg-white/50 px-5 py-6 backdrop-blur-sm md:max-lg:px-3 md:max-lg:py-5">
 
@@ -828,7 +833,8 @@ border border-[#e8ddff] bg-gradient-to-br from-[#faf7ff] via-[#f5efff] to-[#eee5
 
 
 
-<section class="mx-auto mt-16 w-[92%] max-w-[1100px] w-full min-h-[290px] relative overflow-hidden bg-gradient-to-br from-[#faf8ff] via-[#f5f0ff] to-[#eee7ff] px-10 py-10 pb-16 md:max-lg:px-6 md:max-lg:py-8 max-md:px-4 max-md:py-7 max-md:pb-10">
+<section class="mx-auto mt-16 w-[92%] max-w-[1100px] w-full min-h-[290px] relative overflow-hidden bg-gradient-to-br from-[#faf8ff] via-[#f5f0ff] to-[#eee7ff] 
+px-10 py-10 pb-16 md:max-lg:px-6 md:max-lg:py-8 max-md:px-4 max-md:py-7 max-md:pb-10" data-aos="fade-up">
 
     <div class="relative z-10 mx-auto max-w-[1100px]">
 
@@ -949,7 +955,7 @@ border border-[#e8ddff] bg-gradient-to-br from-[#faf7ff] via-[#f5efff] to-[#eee5
 
 
 
-<footer class="relative mt-16 w-full overflow-hidden bg-gradient-to-r from-[#351078] via-[#40128f] to-[#5215b9] text-white">
+<footer class="relative mt-16 w-full overflow-hidden bg-gradient-to-r from-[#351078] via-[#40128f] to-[#5215b9] text-white"  data-aos="fade-up">
 
     <div class="absolute inset-0 pointer-events-none opacity-30">
         <div class="absolute -top-24 left-[-5%] h-48 w-[110%] rounded-[50%] bg-[#8e51ed]"></div>
